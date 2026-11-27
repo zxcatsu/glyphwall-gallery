@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "nebula",
+      "title": "Туманность",
+      "about": "Вращающиеся рукава газа вокруг яркого ядра.",
+      "preview": "https://raw.githubusercontent.com/zxcatsu/glyphwall-gallery/master/previews/nebula.jpg",
+      "video": "https://github.com/zxcatsu/glyphwall-gallery/releases/download/v1/nebula.mp4",
+      "sha256": "8a7fd5cf67c68229ac9081ab872b01d4db7d6a7f2294eca2445da4fdf562a6e3",
+      "size": 599576,
+      "params": {
+        "size": 10,
+        "co": "Цвета видео",
+        "gain": 1.4,
+        "dark": 0.12
+      }
+    },
+    {
+      "id": "vortex",
+      "title": "Вихрь",
+      "about": "Спираль, которая медленно закручивается.",
+      "preview": "https://raw.githubusercontent.com/zxcatsu/glyphwall-gallery/master/previews/vortex.jpg",
+      "video": "https://github.com/zxcatsu/glyphwall-gallery/releases/download/v1/vortex.mp4",
+      "sha256": "4e94a9abd2a5d71e63bfcce51e06ada4a62690af28555da61842e5d822b3ad28",
+      "size": 891535,
+      "params": {
+        "size": 12,
+        "co": "Янтарный",
+        "gain": 1.6,
+        "dark": 0.15
+      }
+    },
+    {
+      "id": "pulse",
+      "title": "Пульс",
+      "about": "Расходящиеся кольца с затуханием.",
+      "preview": "https://raw.githubusercontent.com/zxcatsu/glyphwall-gallery/master/previews/pulse.jpg",
+      "video": "https://github.com/zxcatsu/glyphwall-gallery/releases/download/v1/pulse.mp4",
+      "sha256": "dd8aedc8c9a4c2980cbffe7434d2eff301f3d9c9bb4d689a5cbadfaad109db44",
+      "size": 1353434,
+      "params": {
+        "size": 8,
+        "co": "Циан",
+        "gain": 1.8,
+        "dark": 0.1
+      }
+    },
+    {
+      "id": "aurora",
+      "title": "Полярное сияние",
+      "about": "Волны света в ночном небе.",
+      "preview": "https://raw.githubusercontent.com/zxcatsu/glyphwall-gallery/master/previews/aurora.jpg",
+      "video": "https://github.com/zxcatsu/glyphwall-gallery/releases/download/v1/aurora.mp4",
+      "sha256": "ba334b2587503dcb71c6418e8b7704c53479cb0cae7156e481df68daa9dd9c01",
+      "size": 437638,
+      "params": {
+        "size": 10,
+        "co": "Цвета видео",
+        "gain": 1.5,
+        "dark": 0.18
+      }
+    }
+  ]
+}
